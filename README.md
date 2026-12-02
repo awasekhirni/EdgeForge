@@ -55,3 +55,14 @@ No API keys, no rate limits, no terms-of-service roulette. Just you, your hardwa
 | GPU | Optional | Discrete GPU with 16GB+ VRAM |
 
 Welcome to local AI without compromises.
+
+
+Hello, 
+
+I hope this email finds you in good health. I am the founder of Beta ORI Inc. Among other products, i have built EdgeForge. A Rust-based, privacy-first local inference engine for massive Mixture of Experts (MoE) models. I am looking to partner, test EdgeForge's hardware abstraction layer. Edgeforge was conceptualized and designed for soverign/edge AI. I strongly believe that this would help the mission of democratizing AI with privacy first features. I am looking to add more features to this. Trying to see if i can bring in some more features to make this enterprise grade for deployment on any machine with atleast 64GB ram or 128GB ram. I have already tested on linux machines with 128gb ram. I need to test this for all possible scenarios. 
+If you think we should add new features towards our objectives. please do write an email directly to me aks@betaori.com
+
+I have taken the lowest possible configuration. But I am looking at AMD Ryzen based CPU with atleast 64 to 128gb ram with 4TB NVMe SSD. The reason i choose Tauri is because it is similar to Angular/React. 
+I wish someone from Huawei Ascend team/Alibaba team/Tongyi Lab (Qwen Team) Edge Optimization Engineers can share their feedback if the effort is fruitful. Please do help me identify any potential gaps.
+
+Syed Awase Khirni 
